@@ -366,7 +366,7 @@ An asynchronous conversational lead qualification & edge CRM router:
 | 💼 **LinkedIn** | [Samarth Nimangre](https://www.linkedin.com/in/sam-codesai/) | Professional networking & contract scopes | **< 4 hours** |
 | 🐦 **X (Twitter)** | [@Sam_CodeAI](https://x.com/Sam_CodeAI) | Tech discussions & public updates | **< 6 hours** |
 | 👾 **Reddit** | [u/SamarthBuilds_](https://www.reddit.com/u/SamarthBuilds_/) | Community inquiries & demos | **< 8 hours** |
-| 📸 **Instagram** | [@samarth.buildss](https://www.instagram.com/samarth.buildss/) | Direct chats & social updates | **< 2 hours** |
+| 📸 **Instagram** | [@samarth.buildss](https://www.instagram.com/sam.codes.ai/) | Direct chats & social updates | **< 2 hours** |
 | 📧 **Direct Email** | [samarthknimangre@gmail.com](mailto:samarthknimangre@gmail.com) | Detailed proposals & RFPs | **< 12 hours** |
 
 <br/>
