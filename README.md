@@ -105,7 +105,7 @@ CSS / HTML   ████                        9.3 %   Tailwind CSS v4 & Respo
 ## 📢 4. Recent GitHub Activity Feed
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v5.5.0: RBAC, Prometheus Observability, Cost-Based Planner & Hardened Scale](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.5.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
+1. 🚀 Published release [SutraDB v5.5.0 — Unified Rust SIMD Engine, .sutra.idx Persistence & RBAC](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.5.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
 2. 🚀 Published release [v5.1.0: Zero-Build Embedded Developer Workbench](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.1.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
 3. 🚀 Published release [v5.0.0: Industrial Distributed Edition (gRPC, ColBERT MaxSim, Quad-Modal Search)](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.0.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
 4. 🚀 Published release [v3.4.0: Hardware & NLP Scaling (SIMD Auto-Dispatch, Rayon Multicore & Multi-Lingual NLP)](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v3.4.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
