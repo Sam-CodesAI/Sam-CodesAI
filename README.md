@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ SAM CODES // SAMARTH NIMANGRE
+# ⚡ Sam-CodesAI // SAMARTH NIMANGRE
 ### *Full-Stack Developer & Cloud Automation Engineer*
 
 <br/>
