@@ -270,16 +270,19 @@ A full-stack production platform and 14-table Supabase administrative command ce
 
 ---
 
-### 2. 🧠 [**SutraDB (सूत्र DB) — Embedded Rust + Python Hybrid Vector Database**](https://github.com/Sam-CodesAI/SutraDB) `v5.5.0`
-> **PyPI:** [`pip install sutradb-core==5.5.0`](https://pypi.org/project/sutradb-core/) (Linux/macOS/Windows wheels + standalone zero-Python Rust `sutradb-server` binary) · **GitHub:** [https://github.com/Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB) · **Release:** [`v5.5.0`](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.5.0)
+### 2. 🧠 [**SutraDB (सूत्र DB) — Embedded Rust + Python Hybrid Vector Database**](https://github.com/Sam-CodesAI/SutraDB) `v5.6.0`
+> **PyPI:** [`pip install sutradb-core==5.6.0`](https://pypi.org/project/sutradb-core/) (Linux/macOS/Windows wheels + standalone zero-Python Rust `sutradb-server` binary) · **GitHub:** [https://github.com/Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB) · **Release:** [`v5.6.0`](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.6.0)
 
-An embedded Rust + Python hybrid vector, lexical, and late-interaction search engine engineered with runtime SIMD dispatch:
-* **The Pitch:** Ships as `pip install sutradb-core==5.5.0` with prebuilt Linux/macOS/Windows wheels or a standalone zero-Python Rust `sutradb-server` binary, delivering sub-millisecond retrieval without cloud roundtrips or heavy cluster overhead.
-* **Architecture Specs:**
-  * **Core Engine:** Unified Rust core (`NativeCollection`) with single-slab contiguous arenas, runtime-dispatched `std::arch` SIMD (AVX-512F, AVX2+FMA, ARM NEON), and zero-copy PyO3 ABI3 NumPy bindings (`70.5K docs/s` ingest).
-  * **Quad-Modal Retrieval & Filtering:** Flat dense HNSW (Algorithm 4 + parallel Rayon build), lock-free sparse BM25, WAND sparse SPLADE, ColBERT MaxSim, and a cost-based `RoaringBitmap` SIMD planner for tight metadata filters.
-  * **Storage & Production Hardening:** Atomic `.sutra.idx` sidecar persistence (`3.07 s` cold load at 100K × 768d), buffered `SWB1` binary WAL (verified 100% recovery across 3× `kill -9`), constant-time API key RBAC, and Prometheus `0.0.4` histograms.
-* **Verified Performance (`100K × 768d`, 2-vCPU AVX2/FMA, `332/332` CI tests passing):** **0.187 ms P50** (`4,913.9 QPS`, `100%` Recall@10) 1%-filtered Roaring SIMD; **0.417 ms P50** (`2,291.2 QPS`, `100%` Recall@10) unfiltered HNSW (`m=16`); **2.043 ms P50** (`9.2 MiB` RAM, `92.1%` Recall@10) 32× mmap-evicted 1-Bit BQ.
+An embedded Rust + Python hybrid vector, lexical, and late-interaction search engine engineered with zero-copy mmap storage and runtime SIMD dispatch:
+* **The Pitch:** Ships as `pip install sutradb-core==5.6.0` (Linux/macOS/Windows wheels) or a standalone zero-Python Rust `sutradb-server` binary serving gRPC, REST, RBAC, Prometheus, and the embedded `/ui` Developer Workbench + interactive `sutra>` CLI shell (`--path` / `--url`).
+* **Core Highlights:**
+  * **Storage & SIMD Core:** Zero-copy `MmapVectorStorage` + `SUTRAIDX v2` sidecar (persisted HNSW/IVF/BQ/PQ/ColBERT, `RoaringBitmap` metadata, BM25, and lazy offset-indexed payloads), single-slab contiguous arenas, runtime AVX-512/AVX2/NEON SIMD, and buffered `SWB1` binary WAL (verified across 3× `kill -9` crash cycles).
+  * **Planner, CLI & Quality Gates:** Cost-based `RoaringBitmap` SIMD planner, interactive `sutra>` REPL (`--path` / `--url`), and `337/337` CI tests passing (`0` Clippy warnings).
+* **Verified Same-Host `100K × 768d` Clean Sweep vs. `ChromaDB 1.5.9` (`M=16, ef_c=100, ef_s=128`, 2-vCPU AVX2/FMA):**
+  * **262× faster 1%-filtered search:** `0.183 ms` P50 (`5,320.6` serial QPS, `100%` Recall@10) vs. ChromaDB `48.018 ms` (`20.4` QPS)
+  * **4.9× faster unfiltered search:** `0.398 ms` P50 (`2,269.5` serial QPS, `100%` Recall@10) vs. ChromaDB `1.961 ms` (`504.2` QPS)
+  * **5.3× faster cold start & 1.6× leaner cold RSS:** `96.6 ms` (`274.2 MiB` cold RSS) vs. ChromaDB `511.7 ms` (`437.7 MiB`)
+  * **1.87× faster HNSW build:** `41.71 s` (`2,397 docs/s`) vs. ChromaDB `77.80 s` (`1,285 docs/s`), plus `32×` 1-Bit BQ (`9.2 MiB` heap index, `92.1%` recall)
 
 ---
 
