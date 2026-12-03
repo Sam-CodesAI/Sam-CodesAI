@@ -270,14 +270,14 @@ A full-stack production platform and 14-table Supabase administrative command ce
 
 ---
 
-### 2. 🧠 [**SutraDB (सूत्र DB) — Embedded Rust + Python Hybrid Vector Database**](https://github.com/Sam-CodesAI/SutraDB) `v5.6.0`
-> **PyPI:** [`pip install sutradb-core==5.6.0`](https://pypi.org/project/sutradb-core/) (Linux/macOS/Windows wheels + standalone zero-Python Rust `sutradb-server` binary) · **GitHub:** [https://github.com/Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB) · **Release:** [`v5.6.0`](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.6.0)
+### 2. 🧠 [**SutraDB (सूत्र DB) — Embedded Rust + Python + Node.js Hybrid Vector Database**](https://github.com/Sam-CodesAI/SutraDB) `v5.6.0`
+> **PyPI:** [`pip install sutradb-core==5.6.0`](https://pypi.org/project/sutradb-core/) · **npm:** [`npm install sutradb-core@5.6.0`](https://www.npmjs.com/package/sutradb-core) · **GitHub:** [https://github.com/Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB) · **Release:** [`v5.6.0`](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.6.0)
 
-An embedded Rust + Python hybrid vector, lexical, and late-interaction search engine engineered with zero-copy mmap storage and runtime SIMD dispatch:
-* **The Pitch:** Ships as `pip install sutradb-core==5.6.0` (Linux/macOS/Windows wheels) or a standalone zero-Python Rust `sutradb-server` binary serving gRPC, REST, RBAC, Prometheus, and the embedded `/ui` Developer Workbench + interactive `sutra>` CLI shell (`--path` / `--url`).
+An embedded Rust + Python + Node.js/TypeScript hybrid vector, lexical, and late-interaction search engine engineered with zero-copy mmap storage and runtime SIMD dispatch:
+* **The Pitch:** Ships as `pip install sutradb-core==5.6.0` (Linux/macOS/Windows wheels), `npm install sutradb-core@5.6.0` (native `napi-rs` bindings with zero-copy `Float32Array` + Edge `sutradb-core/client`), or a standalone zero-Python Rust `sutradb-server` binary serving gRPC, REST, RBAC, Prometheus, and the embedded `/ui` Developer Workbench + interactive `sutra>` CLI shell (`--path` / `--url`).
 * **Core Highlights:**
   * **Storage & SIMD Core:** Zero-copy `MmapVectorStorage` + `SUTRAIDX v2` sidecar (persisted HNSW/IVF/BQ/PQ/ColBERT, `RoaringBitmap` metadata, BM25, and lazy offset-indexed payloads), single-slab contiguous arenas, runtime AVX-512/AVX2/NEON SIMD, and buffered `SWB1` binary WAL (verified across 3× `kill -9` crash cycles).
-  * **Planner, CLI & Quality Gates:** Cost-based `RoaringBitmap` SIMD planner, interactive `sutra>` REPL (`--path` / `--url`), and `337/337` CI tests passing (`0` Clippy warnings).
+  * **Planner, CLI & Quality Gates:** Cost-based `RoaringBitmap` SIMD planner, interactive `sutra>` REPL (`--path` / `--url`), native Node.js/TypeScript N-API bindings (`Float32Array` + `sutradb-core/client`), and `342/342` CI tests passing (`100` Rust + `237` Python + `5` Node.js, `0` Clippy warnings).
 * **Verified Same-Host `100K × 768d` Clean Sweep vs. `ChromaDB 1.5.9` (`M=16, ef_c=100, ef_s=128`, 2-vCPU AVX2/FMA):**
   * **262× faster 1%-filtered search:** `0.183 ms` P50 (`5,320.6` serial QPS, `100%` Recall@10) vs. ChromaDB `48.018 ms` (`20.4` QPS)
   * **4.9× faster unfiltered search:** `0.398 ms` P50 (`2,269.5` serial QPS, `100%` Recall@10) vs. ChromaDB `1.961 ms` (`504.2` QPS)
