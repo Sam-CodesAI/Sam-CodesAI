@@ -105,10 +105,10 @@ CSS / HTML   ████                        9.3 %   Tailwind CSS v4 & Respo
 ## 📢 4. Recent GitHub Activity Feed
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [SutraDB v6.0.0 — Multi-Segment LSM Engine, Quantized HNSW & Networked Raft/gRPC](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v6.0.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
-2. 🚀 Published release [SutraDB v5.6.1 — Security & Hardening Patch](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.6.1) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
-3. 🚀 Published release [SutraDB v5.6.0 — Zero-Copy Mmap HNSW, SUTRAIDX v2, Standalone Rust /ui & sutra> CLI](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.6.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
-4. 🚀 Published release [SutraDB v5.5.0 — Unified Rust SIMD Engine, .sutra.idx Persistence & RBAC](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.5.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
+1. 🚀 Published release [SutraDB v6.0.1 — Critical LSM/WAL Crash-Safety, Engine & Security Hardening Patch](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v6.0.1) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
+2. 🚀 Published release [SutraDB v6.0.0 — Multi-Segment LSM Engine, Quantized HNSW & Networked Raft/gRPC](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v6.0.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
+3. 🚀 Published release [SutraDB v5.6.1 — Security & Hardening Patch](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.6.1) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
+4. 🚀 Published release [SutraDB v5.6.0 — Zero-Copy Mmap HNSW, SUTRAIDX v2, Standalone Rust /ui & sutra> CLI](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.6.0) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
 <!--END_SECTION:activity-->
 
 > *⚡ Automatically synchronized via GitHub Action (`.github/workflows/activity.yml`).*
