@@ -270,19 +270,18 @@ A full-stack production platform and 14-table Supabase administrative command ce
 
 ---
 
-### 2. 🧠 [**SutraDB (सूत्र DB) — Embedded Rust + Python + Node.js Hybrid Vector Database**](https://github.com/Sam-CodesAI/SutraDB) `v5.6.0`
-> **PyPI:** [`pip install sutradb-core==5.6.0`](https://pypi.org/project/sutradb-core/) · **npm:** [`npm install sutradb-core@5.6.0`](https://www.npmjs.com/package/sutradb-core) · **GitHub:** [https://github.com/Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB) · **Release:** [`v5.6.0`](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v5.6.0)
+### 2. 🧠 [**SutraDB (सूत्र DB) — Embedded & Distributed Rust + Python + Node.js Hybrid Vector Database**](https://github.com/Sam-CodesAI/SutraDB) `v6.0.1`
+> **PyPI:** [`pip install sutradb-core==6.0.1`](https://pypi.org/project/sutradb-core/) · **npm:** [`npm install sutradb-core@6.0.1`](https://www.npmjs.com/package/sutradb-core) · **crates.io:** [`cargo install sutradb-core --no-default-features`](https://crates.io/crates/sutradb-core) · **GitHub:** [https://github.com/Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB) · **Release:** [`v6.0.1`](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v6.0.1)
 
-An embedded Rust + Python + Node.js/TypeScript hybrid vector, lexical, and late-interaction search engine engineered with zero-copy mmap storage and runtime SIMD dispatch:
-* **The Pitch:** Ships as `pip install sutradb-core==5.6.0` (Linux/macOS/Windows wheels), `npm install sutradb-core@5.6.0` (native `napi-rs` bindings with zero-copy `Float32Array` + Edge `sutradb-core/client`), or a standalone zero-Python Rust `sutradb-server` binary serving gRPC, REST, RBAC, Prometheus, and the embedded `/ui` Developer Workbench + interactive `sutra>` CLI shell (`--path` / `--url`).
+An embedded & distributed Rust + Python + Node.js/TypeScript hybrid vector, lexical, and late-interaction search engine built on a multi-segment LSM storage core with runtime SIMD dispatch:
+* **The Pitch:** Multi-registry release across **PyPI** (`pip install sutradb-core==6.0.1`, Linux `x86_64` + `aarch64`, macOS ARM64, Windows x64), **npm** (`npm install sutradb-core@6.0.1`, 5 native `napi-rs` binaries + zero-native `sutradb-core/client`), and **crates.io** (`cargo install sutradb-core --no-default-features`), alongside a standalone zero-Python Rust `sutradb-server` binary serving gRPC, REST, RBAC, Prometheus, embedded `/ui`, and the `sutra>` CLI shell.
 * **Core Highlights:**
-  * **Storage & SIMD Core:** Zero-copy `MmapVectorStorage` + `SUTRAIDX v2` sidecar (persisted HNSW/IVF/BQ/PQ/ColBERT, `RoaringBitmap` metadata, BM25, and lazy offset-indexed payloads), single-slab contiguous arenas, runtime AVX-512/AVX2/NEON SIMD, and buffered `SWB1` binary WAL (verified across 3× `kill -9` crash cycles).
-  * **Planner, CLI & Quality Gates:** Cost-based `RoaringBitmap` SIMD planner, interactive `sutra>` REPL (`--path` / `--url`), native Node.js/TypeScript N-API bindings (`Float32Array` + `sutradb-core/client`), and `342/342` CI tests passing (`100` Rust + `237` Python + `5` Node.js, `0` Clippy warnings).
-* **Verified Same-Host `100K × 768d` Clean Sweep vs. `ChromaDB 1.5.9` (`M=16, ef_c=100, ef_s=128`, 2-vCPU AVX2/FMA):**
-  * **262× faster 1%-filtered search:** `0.183 ms` P50 (`5,320.6` serial QPS, `100%` Recall@10) vs. ChromaDB `48.018 ms` (`20.4` QPS)
-  * **4.9× faster unfiltered search:** `0.398 ms` P50 (`2,269.5` serial QPS, `100%` Recall@10) vs. ChromaDB `1.961 ms` (`504.2` QPS)
-  * **5.3× faster cold start & 1.6× leaner cold RSS:** `96.6 ms` (`274.2 MiB` cold RSS) vs. ChromaDB `511.7 ms` (`437.7 MiB`)
-  * **1.87× faster HNSW build:** `41.71 s` (`2,397 docs/s`) vs. ChromaDB `77.80 s` (`1,285 docs/s`), plus `32×` 1-Bit BQ (`9.2 MiB` heap index, `92.1%` recall)
+  * **Multi-Segment LSM Storage:** `MANIFEST.json`, `SWB2` monotonic LSN WAL, immutable `mmap` `SealedSegment`s, and non-blocking background compaction with `enable_wal=True` default on disk and auto-ANN routing.
+  * **Quantized Hybrid & Distributed Engine:** Quantized SQ8/BQ HNSW + 2-stage `mmap` FP32 reranking, quad-modal retrieval (HNSW, BM25, WAND sparse, ColBERT), cost-based `RoaringBitmap` SIMD planner, networked Tonic gRPC sharding + 2-phase global BM25 + persisted Raft, embedded Rust `/ui` + `sutra>` CLI shell.
+  * **Quality Gate:** `400/400` tests passing (`139` Rust + `252` Python + `9` Node.js), `0` Clippy warnings, `5/5` chaos tests (`3× kill -9` 100% WAL recovery).
+* **Verified Performance & Scale:**
+  * **250K × 768d BQ-HNSW + 5-Segment LSM:** `22.89 MiB` heap vector RAM (`32×` compression vs. `732.4 MiB` FP32), **`99.80%` Recall@10**, **`2.548 ms` P50**, **`193.42 ms` cold LSM restart**.
+  * **Same-Host `100K × 768d` vs. `ChromaDB 1.5.9` (`M=16`):** **`262×` faster** 1%-filtered search (`0.183 ms` vs. `48.018 ms`), **`4.9×` faster** unfiltered (`0.398 ms` vs. `1.961 ms`), **`5.3×` faster** cold start (`96.6 ms` vs. `511.7 ms`).
 
 ---
 
