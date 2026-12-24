@@ -105,10 +105,10 @@ CSS / HTML   ████                        9.3 %   Tailwind CSS v4 & Respo
 ## 📢 4. Recent GitHub Activity Feed
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#3](https://github.com/michaelwhitford/mementum/issues/3) in [michaelwhitford/mementum](https://github.com/michaelwhitford/mementum)
-2. ❗ Opened issue [#87](https://github.com/L-Defraiteur/lucivy/issues/87) in [L-Defraiteur/lucivy](https://github.com/L-Defraiteur/lucivy)
-3. ❗ Opened issue [#3129](https://github.com/akitaonrails/ai-memory/issues/3129) in [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)
-4. ❗ Opened issue [#2](https://github.com/phuc-nt/kioku-agent-kit-lite/issues/2) in [phuc-nt/kioku-agent-kit-lite](https://github.com/phuc-nt/kioku-agent-kit-lite)
+1. 🎉 Merged PR [#163](https://github.com/mnemoverse/awesome-agent-memory/pull/163) in [mnemoverse/awesome-agent-memory](https://github.com/mnemoverse/awesome-agent-memory)
+2. 💪 Opened PR [#966](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/966) in [caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026)
+3. 💪 Opened PR [#65](https://github.com/dangkhoasdc/awesome-vector-database/pull/65) in [dangkhoasdc/awesome-vector-database](https://github.com/dangkhoasdc/awesome-vector-database)
+4. 💪 Opened PR [#92](https://github.com/currentslab/awesome-vector-search/pull/92) in [currentslab/awesome-vector-search](https://github.com/currentslab/awesome-vector-search)
 <!--END_SECTION:activity-->
 
 > *⚡ Automatically synchronized via GitHub Action (`.github/workflows/activity.yml`).*
