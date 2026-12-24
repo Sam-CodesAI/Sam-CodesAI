@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/⚡_AVAILABILITY-OPEN_FOR_BUILDS-04060c?style=for-the-badge&logo=codeforces&logoColor=34d399&labelColor=0f172a" alt="Status" />
   </a>
   <a href="https://pypi.org/project/sutradb-core/" target="_blank">
-    <img src="https://img.shields.io/badge/📦_PyPI-sutradb--core_v2.2.0-04060c?style=for-the-badge&logo=pypi&logoColor=00f0ff&labelColor=1e293b" alt="PyPI Package" />
+    <img src="https://img.shields.io/badge/📦_PyPI-sutradb--core_v6.3.0-04060c?style=for-the-badge&logo=pypi&logoColor=00f0ff&labelColor=1e293b" alt="PyPI Package" />
   </a>
   <a href="https://komarev.com/ghpvc/?username=Sam-CodesAI&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS">
     <img src="https://komarev.com/ghpvc/?username=Sam-CodesAI&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -270,18 +270,18 @@ A full-stack production platform and 14-table Supabase administrative command ce
 
 ---
 
-### 2. 🧠 [**SutraDB (सूत्र DB) — Embedded & Distributed Rust + Python + Node.js Hybrid Vector Database**](https://github.com/Sam-CodesAI/SutraDB) `v6.0.1`
-> **PyPI:** [`pip install sutradb-core==6.0.1`](https://pypi.org/project/sutradb-core/) · **npm:** [`npm install sutradb-core@6.0.1`](https://www.npmjs.com/package/sutradb-core) · **crates.io:** [`cargo install sutradb-core --no-default-features`](https://crates.io/crates/sutradb-core) · **GitHub:** [https://github.com/Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB) · **Release:** [`v6.0.1`](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v6.0.1) · **Live Demo:** [Playground](https://sutradb-playground.onrender.com)
+### 2. 🧠 [**SutraDB (सूत्र DB) — Embedded & Distributed Rust Hybrid Vector & Agent Memory Engine**](https://github.com/Sam-CodesAI/SutraDB) `v6.3.0`
+> **PyPI:** [`pip install sutradb-core==6.3.0`](https://pypi.org/project/sutradb-core/) · **npm:** [`npm install sutradb-core@6.3.0`](https://www.npmjs.com/package/sutradb-core) · **MCP:** [`npx -y sutradb-mcp` (`0.2.2`, Glama Rated A)](https://glama.ai/mcp/servers/Sam-CodesAI/SutraDB) · **crates.io:** [`cargo install sutradb-core --no-default-features`](https://crates.io/crates/sutradb-core) · **Release:** [`v6.3.0`](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v6.3.0) · **Cloud:** [sutradb-cloud.vercel.app](https://sutradb-cloud.vercel.app) · **Live Demo:** [Playground](https://sutradb-playground.onrender.com)
 
 An embedded & distributed Rust + Python + Node.js/TypeScript hybrid vector, lexical, and late-interaction search engine built on a multi-segment LSM storage core with runtime SIMD dispatch:
-* **The Pitch:** Multi-registry release across **PyPI** (`pip install sutradb-core==6.0.1`, Linux `x86_64` + `aarch64`, macOS ARM64, Windows x64), **npm** (`npm install sutradb-core@6.0.1`, 5 native `napi-rs` binaries + zero-native `sutradb-core/client`), and **crates.io** (`cargo install sutradb-core --no-default-features`), alongside a standalone zero-Python Rust `sutradb-server` binary serving gRPC, REST, RBAC, Prometheus, embedded `/ui`, and the `sutra>` CLI shell.
+* **The Pitch:** Multi-registry release across **PyPI** (`pip install sutradb-core==6.3.0`, Linux `x86_64` + `aarch64`, macOS ARM64, Windows x64), **npm** (`npm install sutradb-core@6.3.0`, 5 native `napi-rs` binaries + zero-native `sutradb-core/client`), **MCP** (`sutradb-mcp@0.2.2`, Glama Rated A, `correct()` safety guardrails + `SUTRA_ALLOW_CORRECT`), and **crates.io** (`cargo install sutradb-core --no-default-features`), alongside a standalone zero-Python Rust `sutradb-server` binary serving gRPC, REST, RBAC, Prometheus, embedded `/ui`, and the `sutra>` CLI shell.
 * **Core Highlights:**
-  * **Multi-Segment LSM Storage:** `MANIFEST.json`, `SWB2` monotonic LSN WAL, immutable `mmap` `SealedSegment`s, and non-blocking background compaction with `enable_wal=True` default on disk and auto-ANN routing.
-  * **Quantized Hybrid & Distributed Engine:** Quantized SQ8/BQ HNSW + 2-stage `mmap` FP32 reranking, quad-modal retrieval (HNSW, BM25, WAND sparse, ColBERT), cost-based `RoaringBitmap` SIMD planner, networked Tonic gRPC sharding + 2-phase global BM25 + persisted Raft, embedded Rust `/ui` + `sutra>` CLI shell.
-  * **Quality Gate:** `400/400` tests passing (`139` Rust + `252` Python + `9` Node.js), `0` Clippy warnings, `5/5` chaos tests (`3× kill -9` 100% WAL recovery).
-* **Verified Performance & Scale:**
-  * **250K × 768d BQ-HNSW + 5-Segment LSM:** `22.89 MiB` heap vector RAM (`32×` compression vs. `732.4 MiB` FP32), **`99.80%` Recall@10**, **`2.548 ms` P50**, **`193.42 ms` cold LSM restart**.
-  * **Same-Host `100K × 768d` vs. `ChromaDB 1.5.9` (`M=16`):** **`262×` faster** 1%-filtered search (`0.183 ms` vs. `48.018 ms`), **`4.9×` faster** unfiltered (`0.398 ms` vs. `1.961 ms`), **`5.3×` faster** cold start (`96.6 ms` vs. `511.7 ms`).
+  * **Agent Memory Lifecycle & Durability:** Atomic memory superseding (`correct()` / `supersedes_id` / `logical_key`), native TTL (`ttl_secs` / `expires_at`), exponential time-decay RRF, `MANIFEST.json` v6, `SWB2` monotonic LSN WAL, immutable `mmap` `SealedSegment`s, and optional Cloudflare R2 / Backblaze B2 sync (`--features cloud-r2`).
+  * **Quantized Hybrid & Distributed Engine:** Quantized SQ8/BQ HNSW + 2-stage `mmap` FP32 reranking, quad-modal retrieval (HNSW, BM25, WAND sparse, ColBERT), cost-based `RoaringBitmap` SIMD planner, short-lived per-agent SHA-256 RBAC keys, networked Tonic gRPC sharding + persisted Raft, embedded Rust `/ui` + `sutra>` CLI shell.
+* **Verified Performance & Scale (`v6.3.0`, commit `1c3ce55`, `seed=42`, 2-vCPU VM):**
+  * **`50K × 768d` FP32 HNSW (Embedded):** **`0.377 ms`** 5%-filtered (`100.00%` R@10, `62.3×` faster vs. `v6.2.0`), **`0.181 ms`** 1%-filtered (`100.00%`), **`0.379 ms`** unfiltered (`100.00%`), **`53.3 ms`** cold open + 1st query.
+  * **`50K × 768d` 1-Bit BQ:** **`4.6 MiB`** heap BQ + mmap FP32, **`2.67 s`** ingest+build, **`42.7 ms`** cold restart.
+  * **`2.5K × 384d` Hybrid Agent Memory:** **`100.0%` Hit@1 / `100.0%` R@5** at **`0.339 ms`** P50 (vs. `20.0%` Hit@1 for dense-only baselines).
 
 ---
 
