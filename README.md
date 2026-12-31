@@ -105,10 +105,10 @@ CSS / HTML   ████                        9.3 %   Tailwind CSS v4 & Respo
 ## 📢 4. Recent GitHub Activity Feed
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#163](https://github.com/mnemoverse/awesome-agent-memory/pull/163) in [mnemoverse/awesome-agent-memory](https://github.com/mnemoverse/awesome-agent-memory)
-2. 💪 Opened PR [#966](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/966) in [caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026)
-3. 💪 Opened PR [#65](https://github.com/dangkhoasdc/awesome-vector-database/pull/65) in [dangkhoasdc/awesome-vector-database](https://github.com/dangkhoasdc/awesome-vector-database)
-4. 💪 Opened PR [#92](https://github.com/currentslab/awesome-vector-search/pull/92) in [currentslab/awesome-vector-search](https://github.com/currentslab/awesome-vector-search)
+1. 🚀 Published release [SutraDB v6.3.1 & sutradb-mcp@0.2.3](https://github.com/Sam-CodesAI/SutraDB/releases/tag/v6.3.1) in [Sam-CodesAI/SutraDB](https://github.com/Sam-CodesAI/SutraDB)
+2. 🎉 Merged PR [#163](https://github.com/mnemoverse/awesome-agent-memory/pull/163) in [mnemoverse/awesome-agent-memory](https://github.com/mnemoverse/awesome-agent-memory)
+3. 💪 Opened PR [#966](https://github.com/caramaschiHG/awesome-ai-agents-2026/pull/966) in [caramaschiHG/awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026)
+4. 💪 Opened PR [#65](https://github.com/dangkhoasdc/awesome-vector-database/pull/65) in [dangkhoasdc/awesome-vector-database](https://github.com/dangkhoasdc/awesome-vector-database)
 <!--END_SECTION:activity-->
 
 > *⚡ Automatically synchronized via GitHub Action (`.github/workflows/activity.yml`).*
